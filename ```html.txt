@@ -1,0 +1,180 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Advertising & AI Promotion Services</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    line-height:1.6;
+    background:#f5f5f5;
+}
+
+header{
+    background:#222;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.hero{
+    background:#fff;
+    padding:50px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    margin-bottom:10px;
+}
+
+.btn{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:10px;
+}
+
+section{
+    padding:40px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.contact-form{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#222;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Your Business Name</h1>
+    <p>Digital Advertising | AI Content Creation | Social Media Promotion</p>
+</header>
+
+<section class="hero">
+    <h1>Grow Your Business Online</h1>
+    <p>
+        We promote Real Estate, Jewellery, Clothing, Electronics and Local Businesses
+        through Facebook, Instagram and AI-powered marketing.
+    </p>
+
+    <a class="btn" href="https://wa.me/919999999999" target="_blank">
+        Chat on WhatsApp
+    </a>
+</section>
+
+<section>
+    <h2>Our Services</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>Facebook Promotion</h3>
+            <p>Targeted advertising and audience reach.</p>
+        </div>
+
+        <div class="card">
+            <h3>Instagram Marketing</h3>
+            <p>Creative reels, posts and engagement growth.</p>
+        </div>
+
+        <div class="card">
+            <h3>AI Content Creation</h3>
+            <p>Professional images, captions and promotional content.</p>
+        </div>
+
+        <div class="card">
+            <h3>Business Branding</h3>
+            <p>Build a strong online presence for your brand.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Why Choose Us?</h2>
+
+    <ul>
+        <li>Affordable Advertising Packages</li>
+        <li>AI-Powered Creative Content</li>
+        <li>Regular Social Media Posting</li>
+        <li>Fast Customer Support</li>
+        <li>Promotion Across Multiple Groups & Communities</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Contact Us</h2>
+
+    <div class="contact-form">
+
+        <form action="mailto:your@email.com" method="post">
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea rows="5" placeholder="Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Your Business Name | All Rights Reserved
+</footer>
+
+</body>
+</html>
+```
