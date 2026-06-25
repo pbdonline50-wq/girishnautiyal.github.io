@@ -95,7 +95,7 @@ footer{
 <body>
 
 <header>
-    <h1>Your Business Name</h1>
+    <h1>Grish Digital</h1>
     <p>Digital Advertising | AI Content Creation | Social Media Promotion</p>
 </header>
 
@@ -106,7 +106,7 @@ footer{
         through Facebook, Instagram and AI-powered marketing.
     </p>
 
-    <a class="btn" href="https://wa.me/919999999999" target="_blank">
+    <a class="btn" href="https://wa.me/919958677851" target="_blank">
         Chat on WhatsApp
     </a>
 </section>
@@ -156,7 +156,7 @@ footer{
 
     <div class="contact-form">
 
-        <form action="mailto:your@email.com" method="post">
+        <form action="mailto:pbdonline50@gmail.com" method="post">
 
             <input type="text" placeholder="Your Name" required>
 
